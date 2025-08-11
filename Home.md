@@ -1,5 +1,8 @@
 Bem-vindo à `limarka-template-tcc` wiki. Esse repositório é responsável por contém os arquivos do esqueleto (modelo) para iniciar a escrita de um trabalho acadêmico com o [limarka](https://github.com/abntex/limarka). Além disso, este projeto contém várias outras novidades que facilitam a escrita de um trabalho acadêmico.
 
+<img width="512" height="512" alt="android-chrome-512x512" src="https://github.com/user-attachments/assets/0e11849d-0587-4f08-83d4-e94aabf9c58f" />
+
+
 
 ## Arquivo de configuração
 
